@@ -1,0 +1,79 @@
+{
+ "us_check": {
+  "computer": 0.26392717414364797,
+  "without_human_effort": 0.1508144006665102,
+  "mixed": 0.2552193466445772
+ },
+ "uk": {
+  "computer": 0.31376927247021236,
+  "without_human_effort": 0.16967575885534916,
+  "mixed": 0.27534927113761487,
+  "demanding_without_human_effort": 0.03549007534967673,
+  "after_ai_reviewers": 0.224748116210493,
+  "people": 33279400.0,
+  "people_covered": 0.9976141396779991,
+  "computer_share_of_pay": 0.3469964782628925,
+  "by_major_group": [
+   [
+    "Managers, directors and senior officials",
+    3789600,
+    0.382,
+    0.159
+   ],
+   [
+    "Professional occupations",
+    9086500,
+    0.428,
+    0.186
+   ],
+   [
+    "Associate professional occupations",
+    4949600,
+    0.405,
+    0.199
+   ],
+   [
+    "Administrative and secretarial occupations",
+    3033300,
+    0.508,
+    0.447
+   ],
+   [
+    "Skilled trades occupations",
+    2745200,
+    0.137,
+    0.068
+   ],
+   [
+    "Caring, leisure and other service occupations",
+    2889200,
+    0.077,
+    0.032
+   ],
+   [
+    "Sales and customer service occupations",
+    1872100,
+    0.285,
+    0.208
+   ],
+   [
+    "Process, plant and machine operatives",
+    1814700,
+    0.112,
+    0.086
+   ],
+   [
+    "Elementary occupations",
+    3019800,
+    0.066,
+    0.059
+   ]
+  ]
+ },
+ "us_specific": {
+  "share_of_assignments": 0.03063046133608945,
+  "everyday_none_flagged": 0.5503355704697986,
+  "everyday_none_other": 0.5186473429951691,
+  "uk_weighted_share": 0.0413658921158396
+ }
+}

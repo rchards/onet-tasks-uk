@@ -1,0 +1,4 @@
+sources/
+__pycache__/
+.DS_Store
+rerun/*.jsonl
